@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastre-se · Mc'Kerllon</title>
+  <meta name="description" content="Cadastro para delivery nos restaurantes Mc'Kerllon.">
+  <meta name="theme-color" content="#0e0c0a">
+  <link rel="icon" href="mc.png">
+  <link rel="preload" href="assets/fonts/big-shoulders-display-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/demo.css">
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/site.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header is-solid">
+    <div class="shell">
+      <a class="brand" href="index.html" aria-label="Mc'Kerllon, página inicial">
+        <img src="mc.png" alt="" width="40" height="40">
+        <span>Mc'Kerllon</span>
+      </a>
+      <nav class="nav" id="menu" aria-label="Principal">
+          <a href="index.html">Início</a>
+          <a href="Cardapio.html">Cardápio</a>
+          <a href="Restaurantes.html">Restaurantes</a>
+          <a href="channel.html">Mc'Channel</a>
+          <a href="Fofura.html">Momento Fofura</a>
+          <a class="nav-cta" href="formulario.html" aria-current="page">Cadastre-se</a>
+      </nav>
+      <div class="header-actions">
+        <span class="greet" data-greet hidden></span>
+        <button class="cart-btn" type="button" data-cart-open aria-label="Abrir carrinho">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg><span class="cart-count" hidden>0</span>
+        </button>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+          <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="page-head" style="padding-bottom:0">
+      <div class="shell">
+        <h1>Cadastre-se</h1>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="shell form-layout">
+        <aside class="form-aside reveal">
+          <p class="lede">Deixe seus dados uma vez e peça delivery do seu restaurante favorito sem repetir tudo de novo.</p>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg><span>Entrega sem contato nos três restaurantes de Recife.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg><span>Seu lanche preferido já fica salvo para o próximo pedido.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span>O Abdias atende 24 horas, todos os dias.</span></li>
+          </ul>
+        </aside>
+
+        <div class="form-card reveal">
+          <h2>Formulário para delivery</h2>
+          <p>Todos os campos são obrigatórios, exceto o lanche preferido.</p>
+          <p class="note form-status" hidden>Você já tem cadastro, <strong></strong>. Altere o que quiser e salve.</p>
+
+          <form id="cadastro" novalidate>
+            <div class="field">
+              <label for="nome">Nome completo</label>
+              <input class="input" type="text" id="nome" name="nome" autocomplete="name" required aria-describedby="nome-erro">
+              <span class="error-msg" id="nome-erro" aria-live="polite"></span>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="email">E-mail</label>
+                <input class="input" type="email" id="email" name="email" autocomplete="email" placeholder="nome@email.com" required aria-describedby="email-erro">
+                <span class="error-msg" id="email-erro" aria-live="polite"></span>
+              </div>
+              <div class="field">
+                <label for="data_nascimento">Data de nascimento</label>
+                <input class="input" type="date" id="data_nascimento" name="data_nascimento" autocomplete="bday" required aria-describedby="data_nascimento-erro">
+                <span class="error-msg" id="data_nascimento-erro" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <fieldset class="field">
+              <legend>Restaurante</legend>
+              <div class="choices">
+                <div class="choice">
+                  <input type="radio" id="r-agamenon" name="restaurante" value="agamenon" required>
+                  <label for="r-agamenon"><span>McDonald's da Agamenon <small>· fecha às 02:00</small></span></label>
+                </div>
+                <div class="choice">
+                  <input type="radio" id="r-abdias" name="restaurante" value="abdias" required>
+                  <label for="r-abdias"><span>McDonald's da Abdias <small>· 24 horas</small></span></label>
+                </div>
+                <div class="choice">
+                  <input type="radio" id="r-boaviagem" name="restaurante" value="boa-viagem" required>
+                  <label for="r-boaviagem"><span>McDonald's de Boa Viagem <small>· fecha às 00:00</small></span></label>
+                </div>
+              </div>
+              <span class="error-msg" id="restaurante-erro" aria-live="polite"></span>
+            </fieldset>
+
+            <div class="field">
+              <label for="lanche">Lanche preferido <span class="hint">(opcional)</span></label>
+              <select class="input" id="lanche" name="lanche">
+                <option value="">Escolha um lanche</option>
+                <option value="big-mac">Big Mac</option>
+                <option value="duplo-cheddar">Duplo Cheddar</option>
+                <option value="quarteirao">Quarteirão</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="endereco">Endereço de entrega</label>
+              <textarea class="input" id="endereco" name="endereco" autocomplete="street-address" placeholder="Rua, número, bairro e um ponto de referência" required aria-describedby="endereco-erro"></textarea>
+              <span class="error-msg" id="endereco-erro" aria-live="polite"></span>
+            </div>
+
+            <button class="btn btn--gold" type="submit"><span>Criar meu cadastro</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+          </form>
+
+          <div class="success" tabindex="-1" role="status">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>
+            <h2>Tudo certo!</h2>
+            <p>Seu cadastro foi criado. Agora é só escolher o lanche.</p>
+            <div class="success__actions">
+              <button class="btn btn--gold" type="button" data-fav hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg><span></span></button>
+              <a class="btn btn--ghost" href="Cardapio.html">Ver o cardápio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer-meta">
+        <span>© 2026 Mc'Kerllon · Projeto de fã, sem vínculo oficial.</span>
+        <span class="demo-note">Modo demonstração: preços fictícios, pedidos simulados e dados salvos só neste navegador. <button type="button" data-reset-demo>Limpar dados da demo</button></span>
+      </div>
+      <nav aria-label="Rodapé">
+          <a href="Cardapio.html">Cardápio</a>
+          <a href="Restaurantes.html">Restaurantes</a>
+          <a href="channel.html">Mc'Channel</a>
+          <a href="Fofura.html">Momento Fofura</a>
+          <a href="formulario.html">Cadastre-se</a>
+          <a href="pedidos.html">Meus pedidos</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

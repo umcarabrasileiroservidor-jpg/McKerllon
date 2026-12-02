@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Momento Fofura · Mc'Kerllon</title>
+  <meta name="description" content="Galeria de fotos do Momento Fofura.">
+  <meta name="theme-color" content="#0e0c0a">
+  <link rel="icon" href="mc.png">
+  <link rel="preload" href="assets/fonts/big-shoulders-display-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/demo.css">
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/site.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header is-solid">
+    <div class="shell">
+      <a class="brand" href="index.html" aria-label="Mc'Kerllon, página inicial">
+        <img src="mc.png" alt="" width="40" height="40">
+        <span>Mc'Kerllon</span>
+      </a>
+      <nav class="nav" id="menu" aria-label="Principal">
+          <a href="index.html">Início</a>
+          <a href="Cardapio.html">Cardápio</a>
+          <a href="Restaurantes.html">Restaurantes</a>
+          <a href="channel.html">Mc'Channel</a>
+          <a href="Fofura.html" aria-current="page">Momento Fofura</a>
+          <a class="nav-cta" href="formulario.html">Cadastre-se</a>
+      </nav>
+      <div class="header-actions">
+        <span class="greet" data-greet hidden></span>
+        <button class="cart-btn" type="button" data-cart-open aria-label="Abrir carrinho">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg><span class="cart-count" hidden>0</span>
+        </button>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+          <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="page-head">
+      <div class="shell">
+        <h1>Momento <span class="gold">Fofura</span></h1>
+        <p class="lede">Os pequenos clientes mais apaixonados por méqui. Toque numa foto para ver maior.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="shell">
+        <div class="gallery">
+          <a class="shot reveal" href="img (1).jpg">
+            <figure>
+              <img src="img (1).jpg" alt="João e seu legal duplo" width="344" height="337" loading="lazy">
+              <figcaption>João e seu legal duplo</figcaption>
+            </figure>
+          </a>
+          <a class="shot reveal" href="img (5).jpg">
+            <figure>
+              <img src="img (5).jpg" alt="Thomas e sua cabeleira" width="780" height="1023" loading="lazy">
+              <figcaption>Thomas e sua cabeleira</figcaption>
+            </figure>
+          </a>
+          <a class="shot reveal" href="img (3).jpg">
+            <figure>
+              <img src="img (3).jpg" alt="Bebê Marcos (tentando comer o lanche sem dente)" width="469" height="388" loading="lazy">
+              <figcaption>Bebê Marcos (tentando comer o lanche sem dente)</figcaption>
+            </figure>
+          </a>
+          <a class="shot reveal" href="img (4).jpeg">
+            <figure>
+              <img src="img (4).jpeg" alt="Julia (amassando uma torre de hambúrguer)" width="1024" height="694" loading="lazy">
+              <figcaption>Julia (amassando uma torre de hambúrguer)</figcaption>
+            </figure>
+          </a>
+          <a class="shot reveal" href="img (2).jpg">
+            <figure>
+              <img src="img (2).jpg" alt="Bebê Tony" width="177" height="180" loading="lazy">
+              <figcaption>Bebê Tony</figcaption>
+            </figure>
+          </a>
+          <a class="shot reveal" href="img (6).jpg">
+            <figure>
+              <img src="img (6).jpg" alt="Pyong Lee e seu hambúrguer da China" width="1470" height="980" loading="lazy">
+              <figcaption>Pyong Lee e seu hambúrguer da China</figcaption>
+            </figure>
+          </a>
+          <a class="shot reveal" href="img (8).jpg">
+            <figure>
+              <img src="img (8).jpg" alt="Sophia" width="974" height="630" loading="lazy">
+              <figcaption>Sophia</figcaption>
+            </figure>
+          </a>
+          <a class="shot reveal" href="img (7).jpg">
+            <figure>
+              <img src="img (7).jpg" alt="Mulan e Bulma" width="600" height="400" loading="lazy">
+              <figcaption>Mulan e Bulma</figcaption>
+            </figure>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <dialog class="lightbox" aria-label="Foto ampliada">
+      <img src="img (1).jpg" alt="João e seu legal duplo">
+      <div class="lightbox__bar">
+        <span class="lightbox__caption"></span>
+        <button class="icon-btn" type="button" aria-label="Fechar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+    </dialog>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer-meta">
+        <span>© 2026 Mc'Kerllon · Projeto de fã, sem vínculo oficial.</span>
+        <span class="demo-note">Modo demonstração: preços fictícios, pedidos simulados e dados salvos só neste navegador. <button type="button" data-reset-demo>Limpar dados da demo</button></span>
+      </div>
+      <nav aria-label="Rodapé">
+          <a href="Cardapio.html">Cardápio</a>
+          <a href="Restaurantes.html">Restaurantes</a>
+          <a href="channel.html">Mc'Channel</a>
+          <a href="Fofura.html">Momento Fofura</a>
+          <a href="formulario.html">Cadastre-se</a>
+          <a href="pedidos.html">Meus pedidos</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

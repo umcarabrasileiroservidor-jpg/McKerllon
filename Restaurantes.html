@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurantes · Mc'Kerllon</title>
+  <meta name="description" content="Endereços, horários e mapas dos restaurantes em Recife.">
+  <meta name="theme-color" content="#0e0c0a">
+  <link rel="icon" href="mc.png">
+  <link rel="preload" href="assets/fonts/big-shoulders-display-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/demo.css">
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/site.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header is-solid">
+    <div class="shell">
+      <a class="brand" href="index.html" aria-label="Mc'Kerllon, página inicial">
+        <img src="mc.png" alt="" width="40" height="40">
+        <span>Mc'Kerllon</span>
+      </a>
+      <nav class="nav" id="menu" aria-label="Principal">
+          <a href="index.html">Início</a>
+          <a href="Cardapio.html">Cardápio</a>
+          <a href="Restaurantes.html" aria-current="page">Restaurantes</a>
+          <a href="channel.html">Mc'Channel</a>
+          <a href="Fofura.html">Momento Fofura</a>
+          <a class="nav-cta" href="formulario.html">Cadastre-se</a>
+      </nav>
+      <div class="header-actions">
+        <span class="greet" data-greet hidden></span>
+        <button class="cart-btn" type="button" data-cart-open aria-label="Abrir carrinho">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg><span class="cart-count" hidden>0</span>
+        </button>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+          <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="page-head">
+      <div class="shell">
+        <h1>Restaurantes</h1>
+        <p class="lede">Três endereços em Recife, todos com refeição no local, drive-through e entrega sem contato.</p>
+        <button class="btn btn--ghost head-action" type="button" data-nearest><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Mostrar o mais perto de mim</span></button>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="shell stores">
+        <article class="store" data-store="agamenon">
+          <div class="store__media reveal">
+            <img src="loaj1.jpg" alt="Fachada do McDonald's da Agamenon" loading="lazy">
+            <span class="badge " data-status>Fecha às 02:00</span>
+          </div>
+          <div class="reveal">
+            <span class="distance" data-distance hidden></span>
+            <h2>McDonald's da <span class="gold">Agamenon</span></h2>
+            <ul class="facts">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><div><strong>Endereço</strong>Av. Gov. Agamenon Magalhães, 3849 - Boa Vista, Recife - PE, 50070-160</div></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><div><strong>Horário</strong><span data-hours>Fecha às 02:00</span></div></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg><div><strong>Serviços</strong>Refeição no local · Drive-through · Entrega sem contato</div></li>
+            </ul>
+            <div class="map">
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3950.4434115340327!2d-34.899984289949955!3d-8.056170780450376!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7ab190bf3a96897%3A0x9ff6ebb1763058a!2sAv.%20Gov.%20Agamenon%20Magalh%C3%A3es%2C%203849%20-%20Derby%2C%20Recife%20-%20PE%2C%2050110-000!5e0!3m2!1spt-BR!2sbr!4v1698499646445!5m2!1spt-BR!2sbr" title="Mapa do McDonald's da Agamenon" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+            </div>
+            <a class="btn btn--gold" href="https://www.google.com/maps/dir/?api=1&amp;destination=Av.%20Gov.%20Agamenon%20Magalh%C3%A3es%2C%203849%20-%20Boa%20Vista%2C%20Recife%20-%20PE%2C%2050070-160" target="_blank" rel="noopener">Como chegar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+          </div>
+        </article>
+        <article class="store" data-store="abdias">
+          <div class="store__media reveal">
+            <img src="loja2.jpg" alt="Fachada do McDonald's da Abdias" loading="lazy">
+            <span class="badge is-open" data-status>Aberto 24 horas</span>
+          </div>
+          <div class="reveal">
+            <span class="distance" data-distance hidden></span>
+            <h2>McDonald's da <span class="gold">Abdias</span></h2>
+            <ul class="facts">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><div><strong>Endereço</strong>Av. Eng. Abdias de Carvalho, 336 - LUC 01 - Madalena, Recife - PE, 50750-500</div></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><div><strong>Horário</strong><span data-hours>Aberto 24 horas</span></div></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg><div><strong>Serviços</strong>Refeição no local · Drive-through · Entrega sem contato</div></li>
+            </ul>
+            <div class="map">
+              <iframe src="https://www.google.com/maps/embed?pb=!1m23!1m12!1m3!1d126412.72708815748!2d-34.98794932923299!3d-8.060851273125978!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m8!3e6!4m0!4m5!1s0x7ab192b06f9f77b%3A0xfe347288682e2c6e!2sAv.%20Eng.%20Abdias%20de%20Carvalho%2C%20336%20-%20LUC%2001%20-%20Madalena%2C%20Recife%20-%20PE%2C%2050750-500!3m2!1d-8.0608595!2d-34.905547399999996!5e0!3m2!1spt-BR!2sbr!4v1699057356622!5m2!1spt-BR!2sbr" title="Mapa do McDonald's da Abdias" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+            </div>
+            <a class="btn btn--gold" href="https://www.google.com/maps/dir/?api=1&amp;destination=Av.%20Eng.%20Abdias%20de%20Carvalho%2C%20336%20-%20LUC%2001%20-%20Madalena%2C%20Recife%20-%20PE%2C%2050750-500" target="_blank" rel="noopener">Como chegar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+          </div>
+        </article>
+        <article class="store" data-store="boa-viagem">
+          <div class="store__media reveal">
+            <img src="loja3.jpg" alt="Fachada do McDonald's da Boa Viagem" loading="lazy">
+            <span class="badge " data-status>Fecha às 00:00</span>
+          </div>
+          <div class="reveal">
+            <span class="distance" data-distance hidden></span>
+            <h2>McDonald's da <span class="gold">Boa Viagem</span></h2>
+            <ul class="facts">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><div><strong>Endereço</strong>Compl. LT1C - R. Dom João VI, 570 - Boa Viagem, Recife - PE, 51020-900</div></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><div><strong>Horário</strong><span data-hours>Fecha às 00:00</span></div></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg><div><strong>Serviços</strong>Refeição no local · Drive-through · Entrega sem contato</div></li>
+            </ul>
+            <div class="map">
+              <iframe src="https://www.google.com/maps/embed?pb=!1m23!1m12!1m3!1d126394.67528679191!2d-34.9889798285748!3d-8.118418815948349!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m8!3e6!4m0!4m5!1s0x7ab1fad5cf23b7b%3A0x449e3097c86dbc38!2sCompl.%20LT1C%20-%20R.%20Dom%20Jo%C3%A3o%20VI%2C%20570%20-%20Boa%20Viagem%2C%20Recife%20-%20PE%2C%2051020-900!3m2!1d-8.1184421!2d-34.9065704!5e0!3m2!1spt-BR!2sbr!4v1699057513662!5m2!1spt-BR!2sbr" title="Mapa do McDonald's da Boa Viagem" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+            </div>
+            <a class="btn btn--gold" href="https://www.google.com/maps/dir/?api=1&amp;destination=Compl.%20LT1C%20-%20R.%20Dom%20Jo%C3%A3o%20VI%2C%20570%20-%20Boa%20Viagem%2C%20Recife%20-%20PE%2C%2051020-900" target="_blank" rel="noopener">Como chegar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer-meta">
+        <span>© 2026 Mc'Kerllon · Projeto de fã, sem vínculo oficial.</span>
+        <span class="demo-note">Modo demonstração: preços fictícios, pedidos simulados e dados salvos só neste navegador. <button type="button" data-reset-demo>Limpar dados da demo</button></span>
+      </div>
+      <nav aria-label="Rodapé">
+          <a href="Cardapio.html">Cardápio</a>
+          <a href="Restaurantes.html">Restaurantes</a>
+          <a href="channel.html">Mc'Channel</a>
+          <a href="Fofura.html">Momento Fofura</a>
+          <a href="formulario.html">Cadastre-se</a>
+          <a href="pedidos.html">Meus pedidos</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

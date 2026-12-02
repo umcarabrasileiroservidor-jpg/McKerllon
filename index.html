@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mc'Kerllon · Fome de méqui</title>
+  <meta name="description" content="Cardápio, restaurantes em Recife, vídeos e o Momento Fofura do Mc'Kerllon.">
+  <meta name="theme-color" content="#0e0c0a">
+  <link rel="icon" href="mc.png">
+  <link rel="preload" href="assets/fonts/big-shoulders-display-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/demo.css">
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/site.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="shell">
+      <a class="brand" href="index.html" aria-label="Mc'Kerllon, página inicial">
+        <img src="mc.png" alt="" width="40" height="40">
+        <span>Mc'Kerllon</span>
+      </a>
+      <nav class="nav" id="menu" aria-label="Principal">
+          <a href="index.html" aria-current="page">Início</a>
+          <a href="Cardapio.html">Cardápio</a>
+          <a href="Restaurantes.html">Restaurantes</a>
+          <a href="channel.html">Mc'Channel</a>
+          <a href="Fofura.html">Momento Fofura</a>
+          <a class="nav-cta" href="formulario.html">Cadastre-se</a>
+      </nav>
+      <div class="header-actions">
+        <span class="greet" data-greet hidden></span>
+        <button class="cart-btn" type="button" data-cart-open aria-label="Abrir carrinho">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg><span class="cart-count" hidden>0</span>
+        </button>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+          <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero">
+      <div class="hero__media">
+        <img src="d.jpg" alt="Fachada de um McDonald's iluminada à noite, com os arcos dourados acesos" fetchpriority="high">
+      </div>
+      <div class="shell">
+        <div class="hero__content hero__reveal">
+          <h1><span>Fome</span><span class="gold">de méqui.</span></h1>
+          <p class="lede">Os clássicos que você conhece, os restaurantes mais perto de você em Recife e tudo o que rola no Mc'Channel, num só lugar.</p>
+          <div class="hero__actions">
+            <a class="btn btn--gold" href="Cardapio.html">Ver o cardápio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+            <a class="btn btn--ghost" href="Restaurantes.html">Encontrar um restaurante</a>
+          </div>
+          <div class="social">
+          <a href="https://www.instagram.com/mcdonalds_br/" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a>
+          <a href="https://wa.me/551132303223" aria-label="WhatsApp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg></a>
+          <a href="https://twitter.com/McDonalds_BR" aria-label="Twitter / X" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg></a>
+          <a href="https://www.youtube.com/@mcdonalds_br" aria-label="YouTube" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg></a>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="shell">
+        <div class="section-head reveal">
+          <h2>Os clássicos</h2>
+          <a class="link-arrow" href="Cardapio.html">Cardápio completo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </div>
+        <div class="classics">
+          <a class="classic reveal" href="Cardapio.html#hamburgueres">
+            <img src="big.png" alt="Big Mac" width="450" height="305" loading="lazy">
+            <div>
+              <h3>Big Mac</h3>
+              <span>Dois hambúrgueres, molho especial e gergelim</span>
+            </div>
+          </a>
+          <a class="classic reveal" href="Cardapio.html#hamburgueres">
+            <img src="bigg.png" alt="Duplo Cheddar" width="450" height="305" loading="lazy">
+            <div>
+              <h3>Duplo Cheddar</h3>
+              <span>Cheddar cremoso e cebola ao shoyu</span>
+            </div>
+          </a>
+          <a class="classic reveal" href="Cardapio.html#hamburgueres">
+            <img src="biggg.png" alt="Quarteirão" width="450" height="305" loading="lazy">
+            <div>
+              <h3>Quarteirão</h3>
+              <span>Mostarda, ketchup e queijo cheddar</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="shell band">
+        <div class="band__media reveal">
+          <img src="loaj1.jpg" alt="Fachada do McDonald's da Agamenon, em Recife" width="680" height="383" loading="lazy">
+        </div>
+        <div class="reveal">
+          <h2>Três endereços. <span class="gold">Um aberto 24 horas.</span></h2>
+          <p>Agamenon, Abdias e Boa Viagem: veja endereço, horário e o caminho no mapa de cada restaurante.</p>
+          <a class="btn btn--gold" href="Restaurantes.html">Ver restaurantes <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer-meta">
+        <span>© 2026 Mc'Kerllon · Projeto de fã, sem vínculo oficial.</span>
+        <span class="demo-note">Modo demonstração: preços fictícios, pedidos simulados e dados salvos só neste navegador. <button type="button" data-reset-demo>Limpar dados da demo</button></span>
+      </div>
+      <nav aria-label="Rodapé">
+          <a href="Cardapio.html">Cardápio</a>
+          <a href="Restaurantes.html">Restaurantes</a>
+          <a href="channel.html">Mc'Channel</a>
+          <a href="Fofura.html">Momento Fofura</a>
+          <a href="formulario.html">Cadastre-se</a>
+          <a href="pedidos.html">Meus pedidos</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

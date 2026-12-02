@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meus pedidos · Mc'Kerllon</title>
+  <meta name="description" content="Histórico e andamento dos pedidos da demonstração.">
+  <meta name="theme-color" content="#0e0c0a">
+  <link rel="icon" href="mc.png">
+  <link rel="preload" href="assets/fonts/big-shoulders-display-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/demo.css">
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/site.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header is-solid">
+    <div class="shell">
+      <a class="brand" href="index.html" aria-label="Mc'Kerllon, página inicial">
+        <img src="mc.png" alt="" width="40" height="40">
+        <span>Mc'Kerllon</span>
+      </a>
+      <nav class="nav" id="menu" aria-label="Principal">
+          <a href="index.html">Início</a>
+          <a href="Cardapio.html">Cardápio</a>
+          <a href="Restaurantes.html">Restaurantes</a>
+          <a href="channel.html">Mc'Channel</a>
+          <a href="Fofura.html">Momento Fofura</a>
+          <a class="nav-cta" href="formulario.html">Cadastre-se</a>
+      </nav>
+      <div class="header-actions">
+        <span class="greet" data-greet hidden></span>
+        <button class="cart-btn" type="button" data-cart-open aria-label="Abrir carrinho">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg><span class="cart-count" hidden>0</span>
+        </button>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+          <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="page-head">
+      <div class="shell">
+        <h1>Meus pedidos</h1>
+        <p class="lede">Acompanhe a entrega em tempo real. Nesta demonstração cada etapa avança sozinha em poucos minutos.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="shell orders" id="orders-app" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer-meta">
+        <span>© 2026 Mc'Kerllon · Projeto de fã, sem vínculo oficial.</span>
+        <span class="demo-note">Modo demonstração: preços fictícios, pedidos simulados e dados salvos só neste navegador. <button type="button" data-reset-demo>Limpar dados da demo</button></span>
+      </div>
+      <nav aria-label="Rodapé">
+          <a href="Cardapio.html">Cardápio</a>
+          <a href="Restaurantes.html">Restaurantes</a>
+          <a href="channel.html">Mc'Channel</a>
+          <a href="Fofura.html">Momento Fofura</a>
+          <a href="formulario.html">Cadastre-se</a>
+          <a href="pedidos.html">Meus pedidos</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

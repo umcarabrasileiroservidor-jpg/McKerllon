@@ -1,0 +1,26 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-02T17:21:02.402Z",
+        "reason": "Claude: .section has clamp(3.5rem,8vw,6.5rem) padding-block; the border-top divider is between sections, text is not flush"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "channel.html"
+        ],
+        "createdAt": "2026-12-02T17:21:02.545Z",
+        "reason": "Claude: .section has clamp(3.5rem,8vw,6.5rem) padding-block; the border-top divider is between sections, text is not flush"
+      }
+    ]
+  }
+}
